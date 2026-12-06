@@ -19,7 +19,7 @@ origin:
   linkedinUrl: https://www.linkedin.com/feed/update/urn:li:share:7497261379901632512/
   postedAt: 2026-08-23
 metrics:
-  githubStars: 30256
+  githubStars: 30257
   lastCommit: 2026-12-04
   license: NOASSERTION
   archived: false

@@ -17,8 +17,8 @@ links:
   source: https://github.com/yamadashy/repomix
   install: npx repomix@latest
 metrics:
-  githubStars: 29622
-  lastCommit: 2026-12-05
+  githubStars: 29652
+  lastCommit: 2026-12-06
   license: MIT
   archived: false
 addedAt: 2026-09-15

@@ -17,7 +17,7 @@ links:
   source: https://github.com/anthropics/skills/tree/main/skills/mcp-builder
   install: /plugin marketplace add anthropics/skills
 metrics:
-  githubStars: 204562
+  githubStars: 204946
   lastCommit: 2026-12-04
   archived: false
 addedAt: 2026-09-15
