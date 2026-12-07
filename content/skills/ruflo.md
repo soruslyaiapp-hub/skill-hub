@@ -17,8 +17,8 @@ links:
   source: https://github.com/ruvnet/ruflo
   install: npx ruflo init
 metrics:
-  githubStars: 82924
-  lastCommit: 2026-12-06
+  githubStars: 83058
+  lastCommit: 2026-12-07
   license: MIT
   archived: false
 addedAt: 2026-09-15

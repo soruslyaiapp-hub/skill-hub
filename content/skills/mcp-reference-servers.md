@@ -18,7 +18,7 @@ links:
   docs: https://modelcontextprotocol.io
   install: npx -y @modelcontextprotocol/server-memory
 metrics:
-  githubStars: 92586
+  githubStars: 92618
   lastCommit: 2026-12-05
   license: NOASSERTION
   archived: false

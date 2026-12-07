@@ -17,7 +17,7 @@ links:
   source: https://github.com/awslabs/mcp
   install: claude mcp add aws-docs uvx awslabs.aws-documentation-mcp-server@latest
 metrics:
-  githubStars: 9996
+  githubStars: 10002
   lastCommit: 2026-12-06
   license: Apache-2.0
   archived: false

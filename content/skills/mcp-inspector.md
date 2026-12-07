@@ -17,7 +17,7 @@ links:
   source: https://github.com/modelcontextprotocol/inspector
   install: npx @modelcontextprotocol/inspector
 metrics:
-  githubStars: 11434
+  githubStars: 11442
   lastCommit: 2026-12-05
   license: NOASSERTION
   archived: false
