@@ -20,7 +20,7 @@ origin:
   postedAt: 2026-08-07
 metrics:
   githubStars: 2167
-  lastCommit: 2026-12-07
+  lastCommit: 2026-12-08
   license: Apache-2.0
   archived: false
 addedAt: 2026-09-15

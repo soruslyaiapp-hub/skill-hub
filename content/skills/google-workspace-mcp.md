@@ -17,8 +17,8 @@ links:
   source: https://github.com/taylorwilsdon/google_workspace_mcp
   install: uvx workspace-mcp --tool-tier core
 metrics:
-  githubStars: 3645
-  lastCommit: 2026-12-06
+  githubStars: 3647
+  lastCommit: 2026-12-08
   license: MIT
   archived: false
 addedAt: 2026-09-15
