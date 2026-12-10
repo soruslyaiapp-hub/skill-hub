@@ -17,8 +17,8 @@ links:
   source: https://github.com/makenotion/notion-mcp-server
   install: npx @notionhq/notion-mcp-server
 metrics:
-  githubStars: 4744
-  lastCommit: 2026-10-29
+  githubStars: 4748
+  lastCommit: 2026-12-10
   license: MIT
   archived: false
 addedAt: 2026-09-15

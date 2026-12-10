@@ -16,8 +16,8 @@ author:
 links:
   source: https://github.com/oraios/serena
 metrics:
-  githubStars: 32085
-  lastCommit: 2026-12-04
+  githubStars: 32105
+  lastCommit: 2026-12-10
   license: NOASSERTION
   archived: false
 addedAt: 2026-09-15
