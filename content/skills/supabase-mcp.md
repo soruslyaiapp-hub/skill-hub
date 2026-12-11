@@ -16,8 +16,8 @@ author:
 links:
   source: https://github.com/supabase/mcp
 metrics:
-  githubStars: 3046
-  lastCommit: 2026-12-10
+  githubStars: 3052
+  lastCommit: 2026-12-11
   license: Apache-2.0
   archived: false
 addedAt: 2026-09-15
