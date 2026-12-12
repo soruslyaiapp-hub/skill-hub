@@ -18,8 +18,8 @@ links:
   docs: https://www.promptfoo.dev
   install: npx promptfoo@latest init
 metrics:
-  githubStars: 28266
-  lastCommit: 2026-12-11
+  githubStars: 28294
+  lastCommit: 2026-12-12
   license: MIT
   archived: false
 addedAt: 2026-09-15
