@@ -17,7 +17,7 @@ links:
   source: https://github.com/anthropics/skills/tree/main/skills/xlsx
   install: /plugin marketplace add anthropics/skills
 metrics:
-  githubStars: 207357
+  githubStars: 207691
   lastCommit: 2026-12-04
   archived: false
 addedAt: 2026-09-15
