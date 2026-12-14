@@ -18,7 +18,7 @@ links:
   install: env FIRECRAWL_API_KEY=fc-YOUR_API_KEY npx -y firecrawl-mcp
 metrics:
   githubStars: 8062
-  lastCommit: 2026-12-13
+  lastCommit: 2026-12-14
   license: MIT
   archived: false
 addedAt: 2026-09-15

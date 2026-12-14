@@ -17,7 +17,7 @@ links:
   source: https://github.com/microsoft/LLMLingua
   install: pip install llmlingua
 metrics:
-  githubStars: 7026
+  githubStars: 7044
   lastCommit: 2026-11-30
   license: MIT
   archived: false
