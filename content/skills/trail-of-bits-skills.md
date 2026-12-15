@@ -17,8 +17,8 @@ links:
   source: https://github.com/trailofbits/skills
   install: /plugin marketplace add trailofbits/skills
 metrics:
-  githubStars: 8819
-  lastCommit: 2026-12-10
+  githubStars: 8932
+  lastCommit: 2026-12-15
   license: CC-BY-SA-4.0
   archived: false
 addedAt: 2026-09-15

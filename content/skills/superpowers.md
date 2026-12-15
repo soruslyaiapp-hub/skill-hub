@@ -17,8 +17,8 @@ links:
   source: https://github.com/obra/superpowers
   install: /plugin install superpowers@claude-plugins-official
 metrics:
-  githubStars: 337784
-  lastCommit: 2026-12-12
+  githubStars: 338480
+  lastCommit: 2026-12-15
   license: MIT
   archived: false
 addedAt: 2026-09-15

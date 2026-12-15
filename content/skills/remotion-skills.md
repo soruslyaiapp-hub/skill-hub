@@ -18,7 +18,7 @@ links:
   docs: https://www.remotion.dev
   install: npx skills add remotion-dev/skills
 metrics:
-  githubStars: 9377
+  githubStars: 9472
   lastCommit: 2026-12-14
   archived: false
 addedAt: 2026-09-15
