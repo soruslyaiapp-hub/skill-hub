@@ -17,8 +17,8 @@ links:
   source: https://github.com/hashicorp/terraform-mcp-server
   install: claude mcp add terraform -s user -t stdio -- docker run -i --rm hashicorp/terraform-mcp-server
 metrics:
-  githubStars: 1568
-  lastCommit: 2026-12-15
+  githubStars: 1569
+  lastCommit: 2026-12-17
   license: MPL-2.0
   archived: false
 addedAt: 2026-09-15

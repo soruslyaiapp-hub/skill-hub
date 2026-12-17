@@ -17,7 +17,7 @@ links:
   source: https://github.com/microsoft/markitdown
   install: pip install 'markitdown[all]'
 metrics:
-  githubStars: 202260
+  githubStars: 202400
   lastCommit: 2026-12-14
   license: MIT
   archived: false

@@ -17,7 +17,7 @@ links:
   source: https://github.com/musistudio/claude-code-router
   install: npm install -g @musistudio/claude-code-router
 metrics:
-  githubStars: 38611
+  githubStars: 38618
   lastCommit: 2026-11-21
   license: MIT
   archived: false
