@@ -17,7 +17,7 @@ links:
   source: https://github.com/wonderwhy-er/DesktopCommanderMCP
   install: npx @wonderwhy-er/desktop-commander@latest setup
 metrics:
-  githubStars: 10643
+  githubStars: 10652
   lastCommit: 2026-12-18
   license: MIT
   archived: false

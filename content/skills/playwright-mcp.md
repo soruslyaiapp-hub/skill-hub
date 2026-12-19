@@ -18,7 +18,7 @@ links:
   docs: https://playwright.dev
   install: claude mcp add playwright npx @playwright/mcp@latest
 metrics:
-  githubStars: 41195
+  githubStars: 41226
   lastCommit: 2026-12-17
   license: Apache-2.0
   archived: false
