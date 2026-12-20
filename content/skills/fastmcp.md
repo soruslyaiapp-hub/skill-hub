@@ -18,8 +18,8 @@ links:
   docs: https://gofastmcp.com
   install: pip install fastmcp
 metrics:
-  githubStars: 29057
-  lastCommit: 2026-12-19
+  githubStars: 29066
+  lastCommit: 2026-12-20
   license: Apache-2.0
   archived: false
 addedAt: 2026-09-15

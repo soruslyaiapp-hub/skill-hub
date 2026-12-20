@@ -17,7 +17,7 @@ links:
   source: https://github.com/anthropics/skills/tree/main/skills/pptx
   install: /plugin marketplace add anthropics/skills
 metrics:
-  githubStars: 209649
+  githubStars: 210014
   lastCommit: 2026-12-17
   archived: false
 addedAt: 2026-09-15
