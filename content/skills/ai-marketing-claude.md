@@ -17,7 +17,7 @@ links:
   source: https://github.com/zubair-trabzada/ai-marketing-claude
   install: curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-marketing-claude/main/install.sh | bash
 metrics:
-  githubStars: 3053
+  githubStars: 3058
   lastCommit: 2026-03-02
   license: MIT
   archived: false
