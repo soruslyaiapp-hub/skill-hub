@@ -17,7 +17,7 @@ links:
   source: https://github.com/hassancs91/claude-youtube-editor
   install: git clone https://github.com/hassancs91/claude-youtube-editor
 metrics:
-  githubStars: 419
+  githubStars: 421
   lastCommit: 2026-11-05
   license: MIT
   archived: false

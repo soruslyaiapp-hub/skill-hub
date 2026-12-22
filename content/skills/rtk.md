@@ -17,7 +17,7 @@ links:
   source: https://github.com/rtk-ai/rtk
   install: brew install rtk
 metrics:
-  githubStars: 90568
+  githubStars: 90715
   lastCommit: 2026-12-18
   license: Apache-2.0
   archived: false
