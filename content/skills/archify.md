@@ -20,8 +20,8 @@ origin:
   linkedinUrl: https://www.linkedin.com/feed/update/urn:li:share:7500885260323434496/
   postedAt: 2026-09-02
 metrics:
-  githubStars: 113151
-  lastCommit: 2026-12-22
+  githubStars: 113525
+  lastCommit: 2026-12-23
   license: Apache-2.0
   archived: false
 addedAt: 2026-09-15

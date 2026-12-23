@@ -17,7 +17,7 @@ links:
   source: https://github.com/assafelovic/gpt-researcher
   install: pip install gpt-researcher
 metrics:
-  githubStars: 31282
+  githubStars: 31299
   lastCommit: 2026-12-19
   license: Apache-2.0
   archived: false
