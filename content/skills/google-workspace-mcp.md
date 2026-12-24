@@ -18,7 +18,7 @@ links:
   install: uvx workspace-mcp --tool-tier core
 metrics:
   githubStars: 3689
-  lastCommit: 2026-12-22
+  lastCommit: 2026-12-23
   license: MIT
   archived: false
 addedAt: 2026-09-15

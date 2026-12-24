@@ -21,7 +21,8 @@ origin:
   postedAt: 2026-08-12
 metrics:
   githubStars: 18
-  lastCommit: 2026-11-05
+  lastCommit: 2026-12-23
+  license: Apache-2.0
   archived: false
 addedAt: 2026-09-15
 updatedAt: 2026-09-15
