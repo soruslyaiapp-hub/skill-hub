@@ -16,7 +16,7 @@ author:
 links:
   source: https://github.com/anthropics/claude-code-security-review
 metrics:
-  githubStars: 7464
+  githubStars: 7475
   lastCommit: 2026-12-22
   license: MIT
   archived: false
