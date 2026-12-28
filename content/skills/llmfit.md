@@ -20,8 +20,8 @@ origin:
   linkedinUrl: https://www.linkedin.com/feed/update/urn:li:share:7485544168975454208/
   postedAt: 2026-07-22
 metrics:
-  githubStars: 42013
-  lastCommit: 2026-12-27
+  githubStars: 42055
+  lastCommit: 2026-12-28
   license: MIT
   archived: false
 addedAt: 2026-09-15

@@ -17,8 +17,8 @@ links:
   source: https://github.com/upstash/context7
   install: npx ctx7 setup
 metrics:
-  githubStars: 67008
-  lastCommit: 2026-12-25
+  githubStars: 67056
+  lastCommit: 2026-12-28
   license: MIT
   archived: false
 addedAt: 2026-09-15
