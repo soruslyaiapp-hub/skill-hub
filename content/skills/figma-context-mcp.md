@@ -16,7 +16,7 @@ author:
 links:
   source: https://github.com/GLips/Figma-Context-MCP
 metrics:
-  githubStars: 16507
+  githubStars: 16511
   lastCommit: 2026-12-20
   license: MIT
   archived: false

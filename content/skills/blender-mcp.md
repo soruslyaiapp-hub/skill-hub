@@ -17,8 +17,8 @@ links:
   source: https://github.com/ahujasid/blender-mcp
   install: claude mcp add blender uvx blender-mcp
 metrics:
-  githubStars: 42045
-  lastCommit: 2026-12-21
+  githubStars: 42316
+  lastCommit: 2026-12-29
   license: GPL-3.0
   archived: false
 addedAt: 2026-09-15
