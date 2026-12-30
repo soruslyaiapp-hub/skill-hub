@@ -17,7 +17,7 @@ links:
   source: https://github.com/stripe/ai
   docs: https://docs.stripe.com
 metrics:
-  githubStars: 2175
+  githubStars: 2178
   lastCommit: 2026-12-24
   license: MIT
   archived: false

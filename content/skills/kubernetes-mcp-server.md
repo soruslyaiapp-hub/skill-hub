@@ -17,8 +17,8 @@ links:
   source: https://github.com/containers/kubernetes-mcp-server
   install: npx kubernetes-mcp-server@latest
 metrics:
-  githubStars: 2365
-  lastCommit: 2026-12-29
+  githubStars: 2369
+  lastCommit: 2026-12-30
   license: Apache-2.0
   archived: false
 addedAt: 2026-09-15
