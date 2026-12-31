@@ -17,8 +17,8 @@ links:
   source: https://github.com/thedotmack/claude-mem
   install: npx claude-mem install
 metrics:
-  githubStars: 124615
-  lastCommit: 2026-12-30
+  githubStars: 124736
+  lastCommit: 2026-12-31
   license: Apache-2.0
   archived: false
 addedAt: 2026-09-15
