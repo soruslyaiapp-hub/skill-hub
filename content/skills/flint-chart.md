@@ -22,7 +22,7 @@ origin:
   postedAt: 2026-07-30
 metrics:
   githubStars: 4677
-  lastCommit: 2026-12-30
+  lastCommit: 2026-12-31
   license: MIT
   archived: false
 addedAt: 2026-09-15

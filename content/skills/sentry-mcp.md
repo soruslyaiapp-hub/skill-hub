@@ -17,7 +17,7 @@ links:
   source: https://github.com/getsentry/sentry-mcp
   install: npx @sentry/mcp-server@latest --access-token=YOUR_SENTRY_TOKEN
 metrics:
-  githubStars: 1023
+  githubStars: 1024
   lastCommit: 2026-12-31
   license: NOASSERTION
   archived: false
