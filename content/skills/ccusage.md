@@ -17,8 +17,8 @@ links:
   source: https://github.com/ccusage/ccusage
   install: npx ccusage@latest
 metrics:
-  githubStars: 20125
-  lastCommit: 2027-01-01
+  githubStars: 20137
+  lastCommit: 2027-01-02
   license: MIT
   archived: false
 addedAt: 2026-09-15
